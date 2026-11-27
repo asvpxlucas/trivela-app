@@ -1,0 +1,13 @@
+{
+  "appId": "io.github.asvpxlucas.trivela",
+  "appName": "Trivela",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#fff4e6"
+  },
+  "plugins": {
+    "SystemBars": {
+      "style": "LIGHT"
+    }
+  }
+}

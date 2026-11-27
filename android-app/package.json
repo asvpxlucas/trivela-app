@@ -1,0 +1,12 @@
+{
+  "name": "trivela-android",
+  "private": true,
+  "description": "Monta o APK do Trivela no GitHub Actions do repositório público (veja android-app/apk.yml). @capacitor/core e @capacitor/app precisam ter a mesma versão do package.json do jogo.",
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  }
+}
